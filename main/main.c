@@ -109,6 +109,7 @@ void app_main()
 	}else
 	{
 		printf("队列创建失败！！\r\n");
+		printf("!!第二次修改");
 	}
 		
 	xTaskCreate(&start_task, "start_task", 2048, NULL, 5, NULL);
